@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vehicle Service Manager</title>
+  <link rel="stylesheet" href="style.css"> 
+</head>
+<body>
+  <div class="container">
+    <h1> Vehicle Service Manager</h1>
+
+    <section class="card add">
+      <h2>Add Vehicle Record</h2>
+      <form id="addForm">
+        <label>Owner Name:</label>
+        <input type="text" id="ownerName" required>
+
+        <label>Service Year:</label>
+        <input type="number" id="serviceYear" required>
+
+        <label>Vehicle Type:</label>
+        <input type="text" id="vehicleType" required>
+
+        <button type="submit">Add Vehicle</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>View Vehicles by Year</h2>
+      <input type="number" id="searchYear" placeholder="Enter Year">
+      <button onclick="getVehiclesByYear()">Search</button>
+
+      <table id="vehicleTable">
+        <thead>
+          <tr>
+            <th>Service ID</th>
+            <th>Owner Name</th>
+            <th>Service Year</th>
+            <th>Vehicle Type</th>
+          </tr>
+        </thead>
+        <tbody>
+          </tbody>
+      </table>
+    </section>
+
+    <section class="card type">
+      <h2>Get Vehicle Type by Service ID</h2>
+      <input type="number" id="serviceId" placeholder="Enter Service ID">
+      <button onclick="getVehicleType()">Get Type</button>
+      <p id="vehicleTypeResult">Awaiting input...</p>
+    </section>
+
+    <section class="card delete">
+      <h2>Delete All Records by Year</h2>
+      <input type="number" id="deleteYear" placeholder="Enter Year">
+      <button onclick="deleteByYear()">Delete</button>
+      <p id="deleteResult">Awaiting input...</p>
+    </section>
+  </div>
+
+  <script src="script.js"></script> 
+</body>
+</html>

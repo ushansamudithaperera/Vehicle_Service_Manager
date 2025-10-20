@@ -1,0 +1,114 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f9f6f6;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 900px;
+  margin: 30px auto;
+  background: #dadce0;
+  padding: 20px 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+h1 {
+  text-align: center;
+  color: #0849a9; 
+  margin-bottom: 30px;
+}
+
+.card {
+  border: 1px solid #ddd;
+  padding: 20px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  background: #fafafa;
+}
+
+h2 {
+  color: #333333;
+  margin-bottom: 10px;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+    color: #555;
+}
+
+input[type="text"], input[type="number"] {
+  width: 95%;
+  padding: 8px;
+  margin: 8px 0 15px 0;
+  border-radius: 6px;
+  border: 1px solid #cccccc;
+  box-sizing: border-box; 
+}
+
+button {
+  padding: 8px 16px;
+  background: #0078d4; 
+  color: rgb(255, 255, 255);
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 5px;
+}
+
+button:hover {
+  background: #005ea3;
+}
+
+
+.add button {
+  background: #25c64a; 
+}
+
+.add button:hover {
+  background: #1e9139;
+}
+
+
+.type button {
+  background: #8d8010; 
+}
+
+.type button:hover {
+  background: #665d0c;
+}
+
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+th, td {
+  border: 1px solid #dddddd;
+  padding: 10px;
+  text-align: center;
+}
+
+th {
+  background-color: #0078d4;
+  color: rgb(255, 255, 255);
+}
+
+.delete button {
+  background: #e63946;
+}
+
+.delete button:hover {
+  background: #c1121f;
+}
+
+p {
+  color: #333333;
+  margin-top: 10px;
+  font-weight: bold;
+}
